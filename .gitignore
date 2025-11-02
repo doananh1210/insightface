@@ -1,0 +1,72 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+venv311/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files
+*.pkl
+*.joblib
+*.onnx
+*.pth
+*.h5
+
+# Data
+employee_db.joblib
+face_classifier_svm.pkl
+attendance_log.csv
+
+# Temporary registration images
+temp_register_*.jpg
+temp_register_*.png
+temp_register_*.jpeg
+
+# InsightFace (embedded git repo)
+insightface/
+
+# Dataset
+dataset/
+*.zip
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
